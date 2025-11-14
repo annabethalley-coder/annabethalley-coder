@@ -1,0 +1,117 @@
+body {
+    background-color: rgb(43, 154, 159);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    padding: 20px;
+    
+}
+
+h1, .main-title {
+    text-transform: uppercase;
+    font-size: 2.5rem;
+    color: rgb(82, 36, 99);
+    margin: 10px 0 16px 0;
+}
+
+h2 {
+    font-size: 1.1rem;
+    color: rgb(21, 19, 19);
+    margin: 0 0 8px 0;
+}
+
+ul {
+    list-style-type: square;
+    margin: 20px;
+    padding: 0;
+    font-size: medium;
+}
+
+li {
+  display: inline-block;
+  margin: 10px;
+  list-style: none;
+  border-radius: 50px;
+  border: 2px solid rgb(0, 0, 0);
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+}
+
+a:link
+{
+    color:rgb(20, 199, 133);
+    text-decoration:none;
+}
+a:visited
+{
+    color:rgb(31, 206, 87);
+    text-decoration:none;
+}
+a:hover
+{
+    color:rgb(23, 23, 150);
+    text-decoration:overline;
+    font-family: 'Times New Roman', Times, serif;
+}  
+a:active
+{
+    color:rgb(23, 23, 150);
+    text-decoration:underline;
+}
+
+.weapon {
+    gap: 20px; 
+    margin: 20px 0;
+    background: rgba(255,255,255,0.06);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.weapon img {
+    float:right;
+    width: 155px;
+    margin-bottom:10px;
+    border-radius: 10px;
+    flex: 1 1 60%;
+}
+
+.card {
+  background: rgba(197,84,84,.92);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.12);
+  margin: 20px;
+}
+
+.card > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  align-items: center;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.photo {
+    text-align: center;
+    max-width: 260px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    display: block;
+}
+
+.wide-photo {
+    display: block;
+    margin: 40px auto;
+    max-width: 1200px;
+    width: 100%;
+    text-align: center;
+}
+
+.menu {
+    text-align:center;
+}
